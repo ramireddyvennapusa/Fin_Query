@@ -1,0 +1,5 @@
+{
+  "name": "Financial Document Q&A Assistant",
+  "description": "An intelligent web application that allows users to upload financial documents (PDF, Excel) and ask questions about them using a conversational AI assistant powered by Gemini.",
+  "requestFramePermissions": []
+}
